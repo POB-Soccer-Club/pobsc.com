@@ -5,14 +5,14 @@ lead: "Registration for the 2026–27 season is open."
 section: Programs
 
 programs:
-  - title: "Fall 2026–Spring 2027 Intramural (U5–U9)"
-    description: "Our recreational intramural league for players ages U5 through U9."
-    url: "https://pobsc.byga.net/programs/kv9ubfcbwv/signup"
-    qr: assets/img/qr-intramural.png
-  - title: "2026 Fall Little Nuggets"
+  - title: "Winter 2027 Intramural & Nuggets"
+    description: "Winter indoor registration for intramural players and Little Nuggets."
+    url: "https://pobsc.byga.net/programs/kmj5u7tl09/signup"
+    qr: assets/img/qr-winter-intramural.png
+  - title: "Spring 2027 Little Nuggets"
     description: "Our youngest players' introductory program! Designed to make first experiences with soccer joyful and welcoming."
-    url: "https://pobsc.byga.net/programs/7kp7v5g035/signup"
-    qr: assets/img/qr-little-nuggets.png
+    url: "https://pobsc.byga.net/programs/5m9cx45u4f/signup"
+    qr: assets/img/qr-spring-nuggets.png
   - title: "2026–2027 TOPSoccer (Special Needs)"
     description: "TOPSoccer is a community-based program for athletes with disabilities, providing a safe and supportive environment to play."
     url: "https://pobsc.byga.net/programs/se73xxhnv8/signup"
