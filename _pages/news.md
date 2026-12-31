@@ -4,7 +4,7 @@ title: "Club News"
 section: Info
 ---
 
-<article class="news-post" id="volunteer-registration">
+<article class="news-post" id="volunteer-registration" markdown="1">
   <time datetime="2026-07-07">July 7, 2026</time>
   <h2>2026–27 Volunteer Registration Now Open!</h2>
 
@@ -17,7 +17,7 @@ Questions? Reach out — we'd love to have you join us for the 2026–27 season.
 
 </article>
 
-<article class="news-post" id="registration-2026-27">
+<article class="news-post" id="registration-2026-27" markdown="1">
   <time datetime="2026-06-16">June 16, 2026</time>
   <h2>2026–2027 Registration</h2>
 
