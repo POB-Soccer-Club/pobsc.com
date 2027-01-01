@@ -89,17 +89,17 @@ title: "Plainview–Old Bethpage Soccer Club"
           <article>
             <div class="thumb"></div>
             <div class="txt">
-              <time datetime="2026-07-07">Jul 7, 2026</time>
-              <h3><a href="{{ site.baseurl }}/news.html#volunteer-registration">2026–27 volunteer registration now open</a></h3>
-              <p>We need intramural coaches — no experience needed, just enthusiasm for the game — plus Executive Board members and Division Heads.</p>
+              <time datetime="2027-01-01">Jan 1, 2027</time>
+              <h3><a href="{{ site.baseurl }}/news.html#happy-new-year-2027">Happy New Year from the Executive Board</a></h3>
+              <p>Winter soccer kicks off this weekend. We thank retiring Board members and welcome Hayley Bonanni, Steve Haber and Mike Iacono.</p>
             </div>
           </article>
           <article>
             <div class="thumb"></div>
             <div class="txt">
-              <time datetime="2026-06-16">Jun 16, 2026</time>
-              <h3><a href="{{ site.baseurl }}/news.html#registration-2026-27">2026–2027 registration is open</a></h3>
-              <p>We've moved to Byga, our new online registration platform. Create a free account, pick your program and submit payment.</p>
+              <time datetime="2026-07-07">Jul 7, 2026</time>
+              <h3><a href="{{ site.baseurl }}/news.html#volunteer-registration">2026–27 volunteer registration now open</a></h3>
+              <p>We need intramural coaches — no experience needed, just enthusiasm for the game — plus Executive Board members and Division Heads.</p>
             </div>
           </article>
           <article>

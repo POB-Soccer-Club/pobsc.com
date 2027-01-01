@@ -10,6 +10,7 @@ board:
     phone: "973-600-7995"
     email: president@pobsc.com
   - role: Executive Vice President
+    name: Joseph Iemma
     email: evp@pobsc.com
   - role: Travel Vice President
     name: Scott Wilk
@@ -30,17 +31,6 @@ board:
     phone: "516-721-6222"
     email: secratary@pobsc.com
   - role: Trustee
-    name: Joseph Iemma
-    email: uniforms@pobsc.com
-  - role: Trustee
-    name: Grant Menikoff
-    phone: "212-729-6061"
-    email: g8orgrant@gmail.com
-  - role: Trustee
-    name: Dan Saltzman
-    phone: "516-782-9170"
-    email: dsaltz9@aol.com
-  - role: Trustee
     name: Jessica Schaffer
     phone: "516-729-1870"
     email: jfarina80@gmail.com
@@ -52,6 +42,14 @@ board:
     name: Angela Clark
     phone: "516-314-1983"
     email: angelalively@gmail.com
+  - role: Trustee
+    name: Hayley Bonanni
+    phone: "516-698-3324"
+    email: hayleybonanni@gmail.com
+  - role: Trustee
+    name: Steve Haber
+  - role: Trustee
+    name: Mike Iacono
   - role: Parliamentarian
     name: Russ Bank
     phone: "516-528-5380"
